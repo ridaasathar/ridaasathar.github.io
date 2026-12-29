@@ -3,212 +3,270 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Rida Sathar — IMCA student, curious about coding and technology.">
-  <title>Rida Sathar | Portfolio</title>
+  <meta name="description" content="Portfolio of Rida Sathar, an IMCA student exploring technology, digital marketing and creative interests.">
+  <title>Rida Sathar | Portfolio - Design 2</title>
   <style>
-    :root {
-      --pink: #d77da5;
-      --pink-dark: #a84f79;
-      --pink-soft: #fbeaf1;
-      --pink-pale: #fff7fa;
-      --ink: #352a31;
-      --muted: #796b73;
-      --white: #fff;
-      --line: #f0dce5;
-      --shadow: 0 18px 55px rgba(143, 77, 108, .10);
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0; color: var(--ink); background: #fff;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.65;
-    }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: min(1080px, calc(100% - 42px)); margin: auto; }
-    header {
-      position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.88);
-      backdrop-filter: blur(14px); border-bottom: 1px solid rgba(240,220,229,.8);
-    }
-    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .logo { font-weight: 850; font-size: 1.35rem; letter-spacing: -.06em; color: var(--pink-dark); }
-    .navlinks { display: flex; align-items: center; gap: 27px; font-size: .92rem; color: #65545e; }
-    .navlinks a:hover { color: var(--pink-dark); }
-    .menu { display: none; border: 1px solid var(--line); background: white; color: var(--pink-dark); border-radius: 12px; padding: 8px 12px; }
-    .hero {
-      overflow: hidden; position: relative; padding: 82px 0 92px;
-      background: radial-gradient(circle at 12% 18%, #fce5ef 0, transparent 30%),
-                  radial-gradient(circle at 90% 85%, #f8e8f0 0, transparent 28%), var(--pink-pale);
-    }
-    .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 70px; }
-    .eyebrow { display: inline-flex; gap: 9px; align-items: center; color: var(--pink-dark); background: #fff;
-      border: 1px solid var(--line); border-radius: 99px; padding: 7px 14px; font-size: .83rem; font-weight: 650; }
-    h1 { font-size: clamp(2.7rem, 6vw, 4.8rem); line-height: 1.05; letter-spacing: -.065em; margin: 22px 0 14px; }
-    h1 span { color: var(--pink-dark); }
-    .role { color: var(--pink-dark); font-size: 1.13rem; font-weight: 700; margin: 0 0 14px; }
-    .intro { color: var(--muted); max-width: 560px; font-size: 1.06rem; margin-bottom: 27px; }
-    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px; border-radius: 99px; font-weight: 700; font-size: .92rem; transition: .2s; }
-    .btn-primary { background: var(--pink-dark); color: white; box-shadow: 0 9px 22px rgba(168,79,121,.2); }
-    .btn-primary:hover { transform: translateY(-2px); background: #913d66; }
-    .btn-light { background: white; color: var(--pink-dark); border: 1px solid var(--line); }
-    .btn-light:hover { transform: translateY(-2px); border-color: var(--pink); }
-    .photo-frame { width: min(350px, 100%); aspect-ratio: 4 / 5; margin: auto; padding: 12px; background: white; border-radius: 180px 180px 34px 34px; box-shadow: var(--shadow); transform: rotate(2deg); }
-    .photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; border-radius: 170px 170px 26px 26px; display: block; }
-    section { padding: 82px 0; }
-    .section-head { text-align: center; margin: 0 auto 38px; max-width: 620px; }
-    .kicker { color: var(--pink-dark); text-transform: uppercase; letter-spacing: .16em; font-size: .76rem; font-weight: 800; }
-    h2 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -.05em; line-height: 1.15; margin: 8px 0 12px; }
-    .section-head p { color: var(--muted); margin: 0; }
-    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 25px; align-items: stretch; }
-    .info-card, .about-card, .skill-card { border: 1px solid var(--line); border-radius: 24px; background: white; padding: 28px; box-shadow: var(--shadow); }
-    .info-card { background: var(--pink-pale); }
-    .info-row { padding: 12px 0; border-bottom: 1px solid var(--line); }
-    .info-row:last-child { border: 0; }
-    .info-row small { display: block; color: var(--muted); font-size: .78rem; }
-    .info-row strong { font-size: .98rem; }
-    .about-card p { color: var(--muted); margin: 0 0 14px; }
-    .about-card p:last-child { margin-bottom: 0; }
-    .skills { background: var(--pink-pale); }
-    .skill-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-    .skill-card { text-align: center; padding: 24px 16px; box-shadow: none; transition: .2s; }
-    .skill-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
-    .skill-icon { width: 48px; height: 48px; margin: 0 auto 12px; display: grid; place-items: center; border-radius: 16px; background: var(--pink-soft); color: var(--pink-dark); font-weight: 850; font-size: 1.1rem; }
-    .skill-card strong { display: block; }
-    .level { color: var(--muted); font-size: .82rem; }
-    .education-card { max-width: 720px; margin: auto; padding: 30px; border: 1px solid var(--line); border-left: 5px solid var(--pink); border-radius: 20px; box-shadow: var(--shadow); }
-    .education-card h3 { margin: 0 0 6px; font-size: 1.2rem; }
-    .education-card p { margin: 4px 0; color: var(--muted); }
-    .contact { background: linear-gradient(135deg, #fff7fa, #fbeaf1); }
-    .contact-card { max-width: 700px; margin: auto; background: white; border: 1px solid var(--line); border-radius: 26px; padding: 35px; text-align: center; box-shadow: var(--shadow); }
-    .contact-card p { color: var(--muted); }
-    .socials { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
-    footer { padding: 24px 0; text-align: center; color: var(--muted); font-size: .85rem; }
-    .fade { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
-    .fade.visible { opacity: 1; transform: translateY(0); }
-    @media (max-width: 760px) {
-      .wrap { width: min(100% - 30px, 560px); }
-      .menu { display: block; }
-      .navlinks { display: none; position: absolute; top: 71px; left: 0; right: 0; padding: 18px 25px; background: white; border-bottom: 1px solid var(--line); flex-direction: column; gap: 14px; }
-      .navlinks.open { display: flex; }
-      .hero { padding: 55px 0 68px; }
-      .hero-grid { grid-template-columns: 1fr; gap: 38px; text-align: center; }
-      .intro { margin-left: auto; margin-right: auto; }
-      .actions { justify-content: center; }
-      .photo-frame { width: min(270px, 78%); }
-      section { padding: 65px 0; }
-      .about-grid { grid-template-columns: 1fr; }
-      .skill-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
-      .fade { opacity: 1; transform: none; }
-    }
+
+:root {
+  --forest: #123b2d;
+  --forest-2: #1c5941;
+  --leaf: #b9df75;
+  --cream: #f7f7f0;
+  --paper: #ffffff;
+  --ink: #1b2c24;
+  --muted: #68766d;
+  --line: #e2e8df;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.7;
+}
+a { color: inherit; text-decoration: none; }
+.nav {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 18px 7%; background: rgba(247,247,240,.96);
+  border-bottom: 1px solid var(--line); backdrop-filter: blur(12px);
+}
+.logo { color: var(--forest); font-weight: 900; font-size: 1.35rem; letter-spacing: -1px; }
+.nav-links { display: flex; gap: 22px; flex-wrap: wrap; }
+.nav-links a { font-size: .85rem; color: #536258; font-weight: 700; }
+.nav-links a:hover { color: var(--forest-2); }
+.hero {
+  min-height: 78vh; padding: 100px 9%;
+  display: grid; grid-template-columns: 1.45fr .75fr; gap: 55px;
+  align-items: center; background: var(--forest); color: white;
+  position: relative; overflow: hidden;
+}
+.hero:after {
+  content: ""; position: absolute; width: 430px; height: 430px;
+  border: 1px solid rgba(185,223,117,.22); border-radius: 50%;
+  right: -130px; top: -160px; box-shadow: 0 0 0 45px rgba(185,223,117,.035), 0 0 0 90px rgba(185,223,117,.025);
+}
+.eyebrow { color: var(--leaf); font-weight: 800; text-transform: uppercase; letter-spacing: 3px; font-size: .76rem; }
+h1 { font-family: Georgia, serif; font-size: clamp(3.2rem, 7vw, 6.2rem); line-height: .98; margin: 22px 0 25px; color: white; font-weight: 500; letter-spacing: -3px; }
+.hero p { max-width: 620px; color: #d9e6dc; font-size: 1.06rem; }
+.buttons { display: flex; gap: 13px; margin-top: 32px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 13px 22px; border-radius: 3px; font-weight: 800; font-size: .9rem; transition: .2s; }
+.primary { background: var(--leaf); color: var(--forest); }
+.primary:hover { transform: translateY(-2px); background: #d0ed9b; }
+.secondary { border: 1px solid rgba(255,255,255,.65); color: white; }
+.profile-card {
+  position: relative; z-index: 1; background: #1b4c39; border: 1px solid rgba(255,255,255,.16);
+  padding: 38px 32px; border-radius: 4px; box-shadow: 18px 18px 0 rgba(185,223,117,.12);
+}
+.monogram {
+  width: 122px; height: 122px; display: grid; place-items: center;
+  background: var(--leaf); color: var(--forest); font-family: Georgia, serif;
+  font-size: 2.7rem; margin-bottom: 26px; border-radius: 50%;
+}
+.profile-card h2 { color: white; font-family: Georgia, serif; font-size: 1.65rem; font-weight: 500; }
+.profile-card p { color: #d9e6dc; font-size: .94rem; margin-top: 12px; }
+section { padding: 88px 9%; }
+.section-head { margin-bottom: 35px; }
+.section-head span { color: var(--forest-2); font-weight: 900; text-transform: uppercase; letter-spacing: 2px; font-size: .7rem; }
+h2.section-title { font-family: Georgia, serif; font-size: clamp(2.1rem, 4vw, 3rem); color: var(--forest); margin-top: 7px; font-weight: 500; letter-spacing: -1px; }
+.about-grid, .project-grid, .skill-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.card {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 4px;
+  padding: 30px; box-shadow: 0 12px 35px rgba(22,54,37,.045);
+}
+.card h3 { color: var(--forest); margin-bottom: 12px; font-family: Georgia, serif; font-size: 1.3rem; font-weight: 600; }
+.card p, .card li { color: var(--muted); font-size: .96rem; }
+.facts { list-style: none; }
+.facts li { padding: 8px 0; border-bottom: 1px solid #edf0e9; }
+.facts strong { color: var(--ink); }
+.skills { background: #e9efe4; }
+.skill-grid { grid-template-columns: repeat(4, 1fr); }
+.skill { text-align: left; padding: 22px 18px; border-top: 3px solid var(--forest-2); }
+.skill strong { display: block; color: var(--forest); font-family: Georgia, serif; font-size: 1.2rem; }
+.skill small { color: var(--muted); }
+.project-card { border-top: 3px solid var(--forest-2); }
+.tag {
+  display: inline-block; margin: 13px 6px 0 0; padding: 5px 10px;
+  background: #edf3e8; color: var(--forest); font-size: .75rem; font-weight: 700;
+}
+.timeline { border-left: 3px solid var(--leaf); padding-left: 26px; }
+.timeline-item { margin-bottom: 20px; }
+.timeline-item h3 { color: var(--forest); }
+.timeline-item p { color: var(--muted); }
+.contact { background: var(--forest); color: white; text-align: center; }
+.contact h2 { color: white; }
+.contact p { color: #d9e6dc; max-width: 600px; margin: 12px auto 25px; }
+.contact .secondary { border-color: var(--leaf); color: var(--leaf); }
+footer { text-align: center; padding: 22px; background: #0d2d22; color: #d9e6dc; font-size: .84rem; }
+@media (max-width: 760px) {
+  .nav { padding: 15px 5%; align-items: flex-start; gap: 12px; flex-direction: column; }
+  .nav-links { gap: 13px; }
+  .hero { grid-template-columns: 1fr; padding: 72px 6%; }
+  section { padding: 65px 6%; }
+  .about-grid, .project-grid, .skill-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .about-grid, .project-grid, .skill-grid { grid-template-columns: 1fr; }
+  h1 { letter-spacing: -1.5px; }
+}
+
   </style>
 </head>
 <body>
-  <header>
-    <nav class="wrap">
-      <a class="logo" href="#home">Rida.</a>
-      <button class="menu" id="menuBtn" aria-label="Toggle navigation">Menu</button>
-      <div class="navlinks" id="navlinks">
-        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  <nav class="nav">
+    <a class="logo" href="#home">RS.</a>
+    <div class="nav-links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#education">Education</a><a href="#mdc">Coursework</a><a href="#certificates">Certificates</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div>
+      <div class="eyebrow">Computer Science Student</div>
+      <h1>Hi, I'm<br>Rida Sathar.</h1>
+      <p>I am an IMCA student who enjoys exploring technology, coding, digital marketing and creative ideas. I am building my skills step by step and staying open to different opportunities in the technology field.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">View My Work</a>
+        <a class="btn secondary" href="#contact">Get in Touch</a>
       </div>
-    </nav>
+    </div>
+    <div class="profile-card">
+      <div class="monogram">RS</div>
+      <h2>Learning. Building. Growing.</h2>
+      <p>Interested in learning, creating and discovering how technology and creativity can work together.</p>
+    </div>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="wrap hero-grid">
-        <div class="fade">
-          <span class="eyebrow">✿ Welcome to my portfolio</span>
-          <h1>Hello, I'm <span>Rida Sathar.</span></h1>
-          <p class="role">Computer Science Student · Aspiring Developer</p>
-          <p class="intro">I’m an IMCA student who enjoys coding, exploring technology and learning something new every day. I’m at the beginning of my programming journey, and excited to keep growing.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#about">Get to know me</a>
-            <a class="btn btn-light" href="#contact">Connect with me</a>
-          </div>
-        </div>
-        <div class="photo-frame fade">
-          <img src="assets/rida-profile.jpeg" alt="Portrait of Rida Sathar">
-        </div>
+  <section id="about">
+    <div class="section-head"><span>Get to know me</span><h2 class="section-title">About Me</h2></div>
+    <div class="about-grid">
+      <div class="card">
+        <h3>A little about me</h3>
+        <p>I am a fourth-semester Integrated MCA student at Rajagiri College of Social Sciences. I enjoy coding, exploring different areas of technology and learning new things. I am also interested in digital marketing, creative work and entrepreneurship. Outside academics, I enjoy drawing, listening to music and photography. I am still exploring my career direction and look forward to discovering where my interests take me.</p>
       </div>
-    </section>
+      <div class="card">
+        <h3>Academic details</h3>
+        <ul class="facts">
+          <li><strong>Name:</strong> Rida Sathar</li>
+          <li><strong>Course:</strong> Integrated MCA (IMCA)</li>
+          <li><strong>Semester:</strong> Fourth Semester</li>
+          <li><strong>College:</strong> Rajagiri College of Social Sciences</li>
+          <li><strong>Interests:</strong> Coding, digital marketing and creative activities</li>
+          <li><strong>Hobbies:</strong> Drawing, music and photography</li>
+          <li><strong>Career goal:</strong> Exploring opportunities in technology and entrepreneurship</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-    <section id="about">
-      <div class="wrap">
-        <div class="section-head fade"><span class="kicker">A little about me</span><h2>Getting to know Rida</h2><p>A curious learner with an interest in coding and the world of technology.</p></div>
-        <div class="about-grid">
-          <div class="info-card fade">
-            <div class="info-row"><small>Name</small><strong>Rida Sathar</strong></div>
-            <div class="info-row"><small>Course</small><strong>Integrated MCA (IMCA)</strong></div>
-            <div class="info-row"><small>Current semester</small><strong>4th Semester</strong></div>
-            <div class="info-row"><small>College</small><strong>Rajagiri College of Social Sciences</strong></div>
-          </div>
-          <div class="about-card fade">
-            <p>I am Rida Sathar, a fourth-semester Integrated MCA student at Rajagiri College of Social Sciences. I enjoy coding and discovering how technology can be used to solve problems.</p>
-            <p>I’m currently building my foundation in programming and strengthening my problem-solving skills. I believe in learning step by step, gaining practical experience and staying open to new opportunities.</p>
-            <p>I'm still exploring the different paths in computer science, and looking forward to discovering where this journey takes me.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+  <section class="skills" id="skills">
+    <div class="section-head"><span>What I know and what I'm learning</span><h2 class="section-title">Skills</h2></div>
+    <div class="skill-grid">
+      <div class="card skill"><strong>C</strong><small>Beginner</small></div>
+      <div class="card skill"><strong>Java</strong><small>Beginner</small></div>
+      <div class="card skill"><strong>Python</strong><small>Beginner</small></div>
+      <div class="card skill"><strong>SQL</strong><small>Beginner</small></div>
+      <div class="card skill"><strong>HTML</strong><small>Planned learning</small></div>
+      <div class="card skill"><strong>CSS</strong><small>Planned learning</small></div>
+      <div class="card skill"><strong>JavaScript</strong><small>Planned learning</small></div>
+      <div class="card skill"><strong>Problem solving</strong><small>Developing</small></div>
+    </div>
+  </section>
 
-    <section class="skills" id="skills">
-      <div class="wrap">
-        <div class="section-head fade"><span class="kicker">What I'm learning</span><h2>My technical skills</h2><p>Currently developing my fundamentals in these programming languages and tools.</p></div>
-        <div class="skill-grid">
-          <div class="skill-card fade"><div class="skill-icon">C</div><strong>C Programming</strong><span class="level">Beginner</span></div>
-          <div class="skill-card fade"><div class="skill-icon">J</div><strong>Java</strong><span class="level">Beginner</span></div>
-          <div class="skill-card fade"><div class="skill-icon">Py</div><strong>Python</strong><span class="level">Beginner</span></div>
-          <div class="skill-card fade"><div class="skill-icon">SQL</div><strong>SQL</strong><span class="level">Beginner</span></div>
-        </div>
+  <section id="projects">
+    <div class="section-head"><span>Things I've worked on</span><h2 class="section-title">Projects</h2></div>
+    <div class="project-grid">
+      <div class="card project-card">
+        <h3>Safe Roads</h3>
+        <p>A road-safety project focused on helping users report road hazards, find emergency assistance and access location-related information. The project aims to make important road-safety information easier to share and access.</p>
+        <span class="tag">Road Safety</span><span class="tag">Web Project</span><span class="tag">Problem Solving</span>
       </div>
-    </section>
+      <div class="card project-card">
+        <h3>Bus Ticket Management System</h3>
+        <p>An academic project developed using Python. The project explores how a bus ticket management process can be represented through a software application. More specific features will be added after the project requirements are confirmed.</p>
+        <span class="tag">Python</span><span class="tag">Academic Project</span>
+      </div>
+      <div class="card project-card">
+        <h3>Blinkit – Software Project Documentation</h3>
+        <p>An academic software documentation project based on Blinkit. My contribution focused on preparing use case diagrams and class diagrams to represent system functionality and structure. This was a documentation and diagramming exercise, not development of the complete Blinkit application.</p>
+        <span class="tag">UML</span><span class="tag">Use Case Diagram</span><span class="tag">Class Diagram</span>
+      </div>
+    </div>
+  </section>
 
-    <section id="education">
-      <div class="wrap">
-        <div class="section-head fade"><span class="kicker">My academic journey</span><h2>Education</h2></div>
-        <div class="education-card fade">
-          <h3>Integrated Master of Computer Applications (IMCA)</h3>
-          <p><strong>Rajagiri College of Social Sciences</strong></p>
-          <p>Currently pursuing · 4th Semester</p>
-        </div>
+  <section id="education">
+    <div class="section-head"><span>My academic journey</span><h2 class="section-title">Education</h2></div>
+    <div class="card timeline">
+      <div class="timeline-item">
+        <h3>Integrated Master of Computer Applications (IMCA)</h3>
+        <p>Rajagiri College of Social Sciences · Currently in fourth semester</p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="contact" id="contact">
-      <div class="wrap">
-        <div class="contact-card fade">
-          <span class="kicker">Let's connect</span>
-          <h2>I'd love to connect with you.</h2>
-          <p>Feel free to visit my profiles and follow my learning journey.</p>
-          <div class="socials">
-            <a class="btn btn-primary" href="https://github.com/ridaasathar" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a class="btn btn-light" href="https://www.linkedin.com/in/rida-sathar-9bba54451" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          </div>
-        </div>
+
+  <section id="mdc" class="skills">
+    <div class="section-head">
+      <span>Multidisciplinary Coursework</span>
+    </div>
+    <div class="project-grid">
+      <div class="card project-card">
+        <h3>Digital Marketing and Creative Advertising</h3>
+        <p>First Semester</p>
       </div>
-    </section>
-  </main>
-  <footer><div class="wrap">Made with care by Rida Sathar · © <span id="year"></span></div></footer>
-  <script>
-    const menuBtn = document.getElementById('menuBtn');
-    const navlinks = document.getElementById('navlinks');
-    menuBtn.addEventListener('click', () => navlinks.classList.toggle('open'));
-    navlinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navlinks.classList.remove('open')));
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.fade').forEach(el => observer.observe(el));
-  </script>
+      <div class="card project-card">
+        <h3>Creative Arts for Well-being</h3>
+        <p>Second Semester</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates" class="skills">
+    <div class="section-head"><span>Learning beyond the classroom</span><h2 class="section-title">Certificates & Achievements</h2></div>
+    <div class="card">
+      <h3>Foundations of Data Science, AI &amp; Machine Learning Training Programme</h3>
+      <p><strong>Issuing organisation:</strong> Grant Thornton Bharat</p>
+      <p><strong>Institution:</strong> Rajagiri College of Social Sciences</p>
+      <p><strong>Date of completion:</strong> 24 February 2026</p>
+      <p><strong>Recognition:</strong> Certificate of Completion</p>
+      <p style="margin-top:12px">Completed the Foundations of Data Science, AI and Machine Learning Training Programme conducted by Grant Thornton Bharat in association with Rajagiri College of Social Sciences.</p>
+      <h3 style="margin-top:22px">Achievements</h3>
+      <p>Academic and extracurricular achievements can be added here as they are confirmed.</p>
+    </div>
+  </section>
+
+
+  <section id="activities">
+    <div class="section-head"><span>Learning and contributing beyond academics</span><h2 class="section-title">Activities & Creative Interests</h2></div>
+    <div class="project-grid">
+      <div class="card project-card">
+        <h3>Digital Marketing & Creative Skills</h3>
+        <p>Completed digital marketing learning activities and explored how digital platforms, creative ideas and online communication can be used to reach and engage audiences. I am interested in continuing to develop my skills in this area.</p>
+        <span class="tag">Digital Marketing</span><span class="tag">Creativity</span><span class="tag">Digital Communication</span>
+      </div>
+      <div class="card project-card">
+        <h3>College Event Volunteering</h3>
+        <p>Volunteered for college events as a member of the decoration committee. Took part in decoration arrangements and event preparations while working with other students. This experience helped me practise teamwork, coordination and creativity.</p>
+        <span class="tag">Volunteering</span><span class="tag">Teamwork</span><span class="tag">Decoration Committee</span>
+      </div>
+      <div class="card project-card">
+        <h3>Personal Creative Interests</h3>
+        <p>I enjoy drawing and photography, and I like exploring creative ideas. I also enjoy listening to music and learning about different areas where creativity and technology come together.</p>
+        <span class="tag">Drawing</span><span class="tag">Photography</span><span class="tag">Creative Thinking</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-head"><span style="color:#b8ddc6">Let's connect</span><h2 class="section-title">Contact</h2></div>
+    <p>I am interested in connecting with students, developers and industry professionals, learning from their experiences and discovering opportunities to grow.</p>
+    <div class="buttons" style="justify-content:center">
+      <a class="btn secondary" href="https://github.com/ridaasathar" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/rida-sathar-9bba54451/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+    </div>
+  </section>
+  <footer>© 2026 Rida Sathar · Personal Portfolio</footer>
 </body>
 </html>
